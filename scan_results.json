@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:18:41.918254+05:30",
+  "updated_at": "2026-12-25T22:58:09.473964+05:30",
   "market_ok": true,
   "vol_regime": {
     "bucket": "LOW",
@@ -47,8 +47,8 @@
       "ofi20": 0.18,
       "cmf20": 0.18,
       "mfi20": 0.18,
-      "execution_mode": "[WATCHLIST — MONITORING]",
-      "thesis_card": "GRADE A+ | RS 90 | Base 1/4 (41d)\nTrend ✓ / Setup Coiling / Sector Bullish / MTF ✓\nInst: unknown | Next event: EARNINGS in 28d\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[WATCHLIST \u2014 MONITORING]",
+      "thesis_card": "GRADE A+ | RS 90 | Base 1/4 (41d)\nTrend \u2713 / Setup Coiling / Sector Bullish / MTF \u2713\nInst: unknown | Next event: EARNINGS in 28d\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     },
     {
       "Symbol": "SAILIFE",
@@ -84,8 +84,8 @@
       "ofi20": 0.195,
       "cmf20": 0.195,
       "mfi20": 0.195,
-      "execution_mode": "[CONFIRMED EOD BREAKOUT — ENTER NEXT OPEN IF GAP <= 1.5%]",
-      "thesis_card": "GRADE A | RS 96 | Base 3/4 (33d)\nTrend ✓ / Setup Consolidating / Sector Bullish / MTF ✓\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[CONFIRMED EOD BREAKOUT \u2014 ENTER NEXT OPEN IF GAP <= 1.5%]",
+      "thesis_card": "GRADE A | RS 96 | Base 3/4 (33d)\nTrend \u2713 / Setup Consolidating / Sector Bullish / MTF \u2713\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     },
     {
       "Symbol": "NAVINFLUOR",
@@ -121,8 +121,8 @@
       "ofi20": 0.203,
       "cmf20": 0.203,
       "mfi20": 0.203,
-      "execution_mode": "[WATCHLIST — MONITORING]",
-      "thesis_card": "GRADE A | RS 92 | Base 4/4 (26d)\nTrend ✓ / Setup Consolidating / Sector Bullish / MTF ✓\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[WATCHLIST \u2014 MONITORING]",
+      "thesis_card": "GRADE A | RS 92 | Base 4/4 (26d)\nTrend \u2713 / Setup Consolidating / Sector Bullish / MTF \u2713\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     },
     {
       "Symbol": "SYRMA",
@@ -158,8 +158,8 @@
       "ofi20": 0.058,
       "cmf20": 0.058,
       "mfi20": 0.058,
-      "execution_mode": "[WATCHLIST — MONITORING]",
-      "thesis_card": "GRADE B | RS 87 | Base 2/4 (21d)\nTrend ✓ / Setup Coiling / Sector Neutral / MTF ✓\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[WATCHLIST \u2014 MONITORING]",
+      "thesis_card": "GRADE B | RS 87 | Base 2/4 (21d)\nTrend \u2713 / Setup Coiling / Sector Neutral / MTF \u2713\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     },
     {
       "Symbol": "NEULANDLAB",
@@ -195,8 +195,8 @@
       "ofi20": 0.179,
       "cmf20": 0.179,
       "mfi20": 0.179,
-      "execution_mode": "[WATCHLIST — MONITORING]",
-      "thesis_card": "GRADE A | RS 77 | Base 3/4 (30d)\nTrend ✓ / Setup Consolidating / Sector Bullish / MTF ✓\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[WATCHLIST \u2014 MONITORING]",
+      "thesis_card": "GRADE A | RS 77 | Base 3/4 (30d)\nTrend \u2713 / Setup Consolidating / Sector Bullish / MTF \u2713\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     },
     {
       "Symbol": "PPLPHARMA",
@@ -237,8 +237,8 @@
       "ofi20": 0.241,
       "cmf20": 0.241,
       "mfi20": 0.241,
-      "execution_mode": "[WATCHLIST — MONITORING]",
-      "thesis_card": "GRADE B | RS 88 | Base 4/4 (40d)\nTrend ✓ / Setup Consolidating / Sector Bullish / MTF ✓\nInst: unknown | Next event: EARNINGS in 34d\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[WATCHLIST \u2014 MONITORING]",
+      "thesis_card": "GRADE B | RS 88 | Base 4/4 (40d)\nTrend \u2713 / Setup Consolidating / Sector Bullish / MTF \u2713\nInst: unknown | Next event: EARNINGS in 34d\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     },
     {
       "Symbol": "POONAWALLA",
@@ -279,8 +279,8 @@
       "ofi20": 0.092,
       "cmf20": 0.092,
       "mfi20": 0.092,
-      "execution_mode": "[WATCHLIST — MONITORING]",
-      "thesis_card": "GRADE B | RS 72 | Base 4/4 (34d)\nTrend ✓ / Setup Consolidating / Sector Bullish / MTF ✓\nInst: unknown | Next event: EARNINGS in 22d\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[WATCHLIST \u2014 MONITORING]",
+      "thesis_card": "GRADE B | RS 72 | Base 4/4 (34d)\nTrend \u2713 / Setup Consolidating / Sector Bullish / MTF \u2713\nInst: unknown | Next event: EARNINGS in 22d\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     },
     {
       "Symbol": "RBLBANK",
@@ -316,8 +316,8 @@
       "ofi20": 0.112,
       "cmf20": 0.112,
       "mfi20": 0.112,
-      "execution_mode": "[WATCHLIST — MONITORING]",
-      "thesis_card": "GRADE B | RS 69 | Base 2/4 (33d)\nTrend ✓ / Setup Consolidating / Sector Bullish / MTF ✓\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[WATCHLIST \u2014 MONITORING]",
+      "thesis_card": "GRADE B | RS 69 | Base 2/4 (33d)\nTrend \u2713 / Setup Consolidating / Sector Bullish / MTF \u2713\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     },
     {
       "Symbol": "AEGISLOG",
@@ -353,8 +353,8 @@
       "ofi20": 0.291,
       "cmf20": 0.291,
       "mfi20": 0.291,
-      "execution_mode": "[WATCHLIST — MONITORING]",
-      "thesis_card": "GRADE B | RS 93 | Base 2/4 (22d)\nTrend ✓ / Setup Consolidating / Sector Bullish / MTF ✓\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[WATCHLIST \u2014 MONITORING]",
+      "thesis_card": "GRADE B | RS 93 | Base 2/4 (22d)\nTrend \u2713 / Setup Consolidating / Sector Bullish / MTF \u2713\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     },
     {
       "Symbol": "ACUTAAS",
@@ -390,8 +390,8 @@
       "ofi20": 0.218,
       "cmf20": 0.218,
       "mfi20": 0.218,
-      "execution_mode": "[WATCHLIST — MONITORING]",
-      "thesis_card": "GRADE B | RS 94 | Base 3/4 (22d)\nTrend ✓ / Setup Consolidating / Sector Bullish / MTF ✓\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[WATCHLIST \u2014 MONITORING]",
+      "thesis_card": "GRADE B | RS 94 | Base 3/4 (22d)\nTrend \u2713 / Setup Consolidating / Sector Bullish / MTF \u2713\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     },
     {
       "Symbol": "URBANCO",
@@ -427,8 +427,8 @@
       "ofi20": 0.259,
       "cmf20": 0.259,
       "mfi20": 0.259,
-      "execution_mode": "[WATCHLIST — MONITORING]",
-      "thesis_card": "GRADE C | RS 83 | Base 1/4 (26d)\nTrend ✓ / Setup Consolidating / Sector Bullish / MTF ✓\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[WATCHLIST \u2014 MONITORING]",
+      "thesis_card": "GRADE C | RS 83 | Base 1/4 (26d)\nTrend \u2713 / Setup Consolidating / Sector Bullish / MTF \u2713\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     },
     {
       "Symbol": "ANANDRATHI",
@@ -464,8 +464,8 @@
       "ofi20": 0.096,
       "cmf20": 0.096,
       "mfi20": 0.096,
-      "execution_mode": "[WATCHLIST — MONITORING]",
-      "thesis_card": "GRADE C | RS 79 | Base 2/4 (34d)\nTrend ✓ / Setup Consolidating / Sector Bullish / MTF ✓\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[WATCHLIST \u2014 MONITORING]",
+      "thesis_card": "GRADE C | RS 79 | Base 2/4 (34d)\nTrend \u2713 / Setup Consolidating / Sector Bullish / MTF \u2713\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     },
     {
       "Symbol": "ATHERENERG",
@@ -501,8 +501,8 @@
       "ofi20": 0.345,
       "cmf20": 0.345,
       "mfi20": 0.345,
-      "execution_mode": "[WATCHLIST — MONITORING]",
-      "thesis_card": "GRADE C | RS 97 | Base 1/4 (32d)\nTrend ✓ / Setup Consolidating / Sector Bullish / MTF ✓\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[WATCHLIST \u2014 MONITORING]",
+      "thesis_card": "GRADE C | RS 97 | Base 1/4 (32d)\nTrend \u2713 / Setup Consolidating / Sector Bullish / MTF \u2713\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     },
     {
       "Symbol": "COHANCE",
@@ -538,8 +538,8 @@
       "ofi20": 0.184,
       "cmf20": 0.184,
       "mfi20": 0.184,
-      "execution_mode": "[WATCHLIST — MONITORING]",
-      "thesis_card": "GRADE C | RS 81 | Base 1/4 (23d)\nTrend ✓ / Setup Consolidating / Sector Bullish / MTF ✓\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[WATCHLIST \u2014 MONITORING]",
+      "thesis_card": "GRADE C | RS 81 | Base 1/4 (23d)\nTrend \u2713 / Setup Consolidating / Sector Bullish / MTF \u2713\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     },
     {
       "Symbol": "CEMPRO",
@@ -575,8 +575,8 @@
       "ofi20": 0.124,
       "cmf20": 0.124,
       "mfi20": 0.124,
-      "execution_mode": "[WATCHLIST — MONITORING]",
-      "thesis_card": "GRADE C | RS 85 | Base 2/4 (41d)\nTrend ✓ / Setup Consolidating / Sector Neutral / MTF ✓\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
+      "execution_mode": "[WATCHLIST \u2014 MONITORING]",
+      "thesis_card": "GRADE C | RS 85 | Base 2/4 (41d)\nTrend \u2713 / Setup Consolidating / Sector Neutral / MTF \u2713\nInst: unknown | Next event: none\nPlan: 2R Target / Trail 20-EMA | Risk 1% (gap-capped @20%)"
     }
   ],
   "scanned_count": 100,
@@ -586,7 +586,7 @@
     "prev_close": 25526.0,
     "chg_pct": -0.96,
     "last_bar_date": "2026-12-24",
-    "as_of_ist": "2026-12-25T17:18:42.017427+05:30",
+    "as_of_ist": "2026-12-25T22:58:09.611859+05:30",
     "breadth_above_sma50": 45.0,
     "breadth_above_sma200": 40.0,
     "universe_size": 100,
@@ -622,7 +622,7 @@
       "mtf_confluence": true,
       "hurst": 0.588,
       "ofi20": 0.18,
-      "thesis_card": "GRADE n/a | RS n/a | Base n/a/4 (n/ad)\nTrend ✓ / Setup Consolidating / Sector n/a / MTF ✓\nInst: unknown | Next event: EARNINGS in 28d\nPlan: GTT Breakout ₹1013.4 / Target 2R | Risk 1% (gap-capped @20%)"
+      "thesis_card": "GRADE n/a | RS n/a | Base n/a/4 (n/ad)\nTrend \u2713 / Setup Consolidating / Sector n/a / MTF \u2713\nInst: unknown | Next event: EARNINGS in 28d\nPlan: GTT Breakout \u20b91013.4 / Target 2R | Risk 1% (gap-capped @20%)"
     }
   ],
   "leaders_board": [
@@ -1058,19 +1058,12 @@
     "strong_sell": 0
   },
   "market_internals": {
-    "oscillator": 0.94,
+    "oscillator": -0.36,
     "up_down_vol_ratio": 0.53,
     "breadth_thrust": false,
-    "confidence": "neutral"
+    "confidence": "weak"
   },
   "internals_history": [
-    {
-      "date": "2026-11-13",
-      "net_advance": -28,
-      "up_down_vol_ratio": 0.72,
-      "ratio": 0.72,
-      "oscillator": -2.93
-    },
     {
       "date": "2026-11-13",
       "net_advance": 5,
@@ -1483,6 +1476,13 @@
       "up_down_vol_ratio": 0.53,
       "ratio": 0.53,
       "oscillator": 0.94
+    },
+    {
+      "date": "2026-12-24",
+      "net_advance": -34,
+      "up_down_vol_ratio": 0.53,
+      "ratio": 0.53,
+      "oscillator": -0.36
     }
   ]
 }
